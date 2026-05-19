@@ -1,5 +1,5 @@
 torch>=2.0
 torchvision>=0.15
-numpy>=1.23
+numpy>=1.23,<2
 matplotlib>=3.6
 scikit-learn>=1.2

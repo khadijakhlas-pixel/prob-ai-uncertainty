@@ -41,9 +41,10 @@ Thumbs.db
 .ipynb_checkpoints
 
 # Project artifacts
-results/
 data/
 checkpoints/
 *.pt
 *.pth
 *.pkl
+# results/ is kept under version control so the README can embed the
+# generated tables and plots; large raw data and trained weights are not.
